@@ -1,0 +1,26 @@
+# Directorios a Ignorar
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Assets/AssetStoreTools/
+/Assets/StreamingAssets/
+
+# Archivos a Ignorar
+*.unityproj
+*.csproj
+*.unity
+*.pidb
+*.suo
+*.sln
+*.user
+*.userprefs
+*.unityeditor
+*.unityapp
+*.DS_Store
+
+# Archivos de caché y logs
+[Ll]ogs/
+.vs/
+.idea/
